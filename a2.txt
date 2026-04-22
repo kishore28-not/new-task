@@ -1,6 +1,6 @@
 hello
-<<<<<<< HEAD
+
 byeee
-=======
+
 hiii
->>>>>>> feature-1
+
